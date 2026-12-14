@@ -1,0 +1,12 @@
+# Versions actually used to develop and verify GeoJeV (Python 3.12, CUDA 12.x/13.x GPU).
+# Qwen3.5 / Qwen3-VL support requires transformers >= 5.
+# torchvision is the image-preprocessing backend of both models; without it transformers
+# falls back to the PIL backend, whose pixel values differ slightly.
+torch==2.12.1
+torchvision==0.27.1
+transformers==5.17.0
+accelerate==1.15.0
+pillow==12.2.0
+numpy==2.4.6
+nltk==3.10.3
+word2number==1.1

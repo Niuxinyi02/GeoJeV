@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+outputs/
+demo_out/
+datasets/
+models/
+# full benchmark manifests are generated locally and hold benchmark annotations
+data/manifests/mme_realworld_rs.json
+data/manifests/lrs_vqa.json
+data/manifests/lrs_gro.json
+
+# editor / notebook leftovers
+.ipynb_checkpoints/
+.DS_Store
